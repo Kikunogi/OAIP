@@ -1,0 +1,3 @@
+Direct traversal: - 1 * 2 - 3 4 
+Reverse traversal: 1 2 3 4 - * - 
+Symmetrical traversal: 1 - 2 * 3 - 4 

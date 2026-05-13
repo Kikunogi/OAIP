@@ -1,0 +1,108 @@
+﻿================================================================================
+Modul: Volumes of geometric bodies
+Author: Sitnikov Egor
+================================================================================
+
+1. DESCRIPTION OF THE MODULE
+--------------------------------------------------------------------------------
+This module contains a set of functions for calculating the volumes
+of basic geometric bodies. If any input parameter is negative, 
+the function returns -1.
+
+2. CONNECTION
+--------------------------------------------------------------------------------
+To use the module in your project, you need to:
+1. Add the "sit_moduls.h" and "sit_moduls.cpp" files to your project.
+2. Include the header file in your program:
+ #include "sit_moduls.h"
+
+3. FUNCTIONS
+--------------------------------------------------------------------------------
+
+double get_volume_parallelipiped(double side_one, double side_two, double height);
+
+Appointment: Calculates the volume of a rectangular parallelepiped.
+Input parameters: side_one (double), side_two (double), height (double)
+Output parameters: double - The computed volume.
+Exceptions: Returns -1 if any parameter < 0.
+Formula: V = a * b * c
+
+--------------------
+
+double get_volume_cube(double side);
+
+Appointment: Calculates the volume of a cube.
+Input parameters: side (double)
+Output parameters: double - The computed volume.
+Exceptions: Returns -1 if side < 0.
+Formula: V = a³
+
+--------------------
+
+double get_volume_prism_threeAngle(double side, double height);
+
+Appointment: Calculates the volume of a regular triangular prism.
+Input parameters: side (double), height (double)
+Output parameters: double - The computed volume.
+Exceptions: Returns -1 if any parameter < 0.
+Formula: V = h * a² * √3 / 4
+
+--------------------
+
+double get_volume_prism_fourAngle(double side, double height);
+
+Appointment: Calculates the volume of a regular quadrangular prism.
+Input parameters: side (double), height (double)
+Output parameters: double - The computed volume.
+Exceptions: Returns -1 if any parameter < 0.
+Formula: V = a² * h
+
+--------------------
+
+double get_volume_pyramid_threeAngle(double side, double height);
+
+Appointment: Calculates the volume of a regular triangular pyramid (tetrahedron).
+Input parameters: side (double), height (double)
+Output parameters: double - The computed volume.
+Exceptions: Returns -1 if any parameter < 0.
+Formula: V = ⅓ * h * a² * √3 / 4
+
+--------------------
+
+double get_volume_pyramid_fourAngle(double side, double height);
+
+Appointment: Calculates the volume of a regular quadrangular pyramid.
+Input parameters: side (double), height (double)
+Output parameters: double - The computed volume.
+Exceptions: Returns -1 if any parameter < 0.
+Formula: V = ⅓ * a² * h
+
+--------------------
+
+double get_volume_cylinder(double radius, double height);
+
+Appointment: Calculates the volume of a cylinder.
+Input parameters: radius (double), height (double)
+Output parameters: double - The computed volume.
+Exceptions: Returns -1 if any parameter < 0.
+Formula: V = π * r² * h (π = 3.1415)
+
+--------------------
+
+double get_volume_cone(double radius, double height);
+
+Appointment: Calculates the volume of a cone.
+Input parameters: radius (double), height (double)
+Output parameters: double - The computed volume.
+Exceptions: Returns -1 if any parameter < 0.
+Formula: V = ⅓ * π * r² * h
+
+--------------------
+
+double get_volume_truncatedCone(double sm_radius, double big_radius, double height);
+
+Appointment: Calculates the volume of a truncated cone.
+Input parameters: sm_radius (double), big_radius (double), height (double)
+Output parameters: double - The computed volume.
+Exceptions: Returns -1 if any parameter < 0.
+Formula: V = ⅓ * π * h * (r₁² + r₁*r₂ + r₂²)
